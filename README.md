@@ -43,6 +43,8 @@ Want a feature added to a payload? Open an issue on its repo and mention me. I h
 Merged PRs in other people's repos, updated daily.
 
 <!-- MERGED_PRS:START -->
+- **[itsPLK/ps5-payload-manager](https://github.com/itsPLK/ps5-payload-manager)** (1 merged)
+  - [#162](https://github.com/itsPLK/ps5-payload-manager/pull/162) fix(storage-hub): pin payloads with available updates to the top · Nov 2026
 - **[quer3q/kraken-mount](https://github.com/quer3q/kraken-mount)** (8 merged)
   - [#134](https://github.com/quer3q/kraken-mount/pull/134) Answer games/info on the ShadowMount+ API · Nov 2026
   - [#131](https://github.com/quer3q/kraken-mount/pull/131) Answer the ShadowMount+ API on 127.0.0.1:10101 too · Nov 2026
