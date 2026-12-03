@@ -43,12 +43,12 @@ Want a feature added to a payload? Open an issue on its repo and mention me. I h
 Merged PRs in other people's repos, updated daily.
 
 <!-- MERGED_PRS:START -->
-- **[quer3q/kraken-mount](https://github.com/quer3q/kraken-mount)** (10 merged)
+- **[quer3q/kraken-mount](https://github.com/quer3q/kraken-mount)** (12 merged)
+  - [#147](https://github.com/quer3q/kraken-mount/pull/147) Failed builds show the title prefix once, and a moved game stays listed · Dec 2026
+  - [#144](https://github.com/quer3q/kraken-mount/pull/144) Files tab with an include list · Dec 2026
   - [#143](https://github.com/quer3q/kraken-mount/pull/143) Web UI polish: clearer hover and state kept across a reload · Nov 2026
   - [#142](https://github.com/quer3q/kraken-mount/pull/142) Add a Disable scanning switch to Settings · Nov 2026
-  - [#134](https://github.com/quer3q/kraken-mount/pull/134) Answer games/info on the ShadowMount+ API · Nov 2026
-  - [#131](https://github.com/quer3q/kraken-mount/pull/131) Answer the ShadowMount+ API on 127.0.0.1:10101 too · Nov 2026
-  - ...and 6 more
+  - ...and 8 more
 - **[itsPLK/ps5-payload-manager](https://github.com/itsPLK/ps5-payload-manager)** (1 merged)
   - [#162](https://github.com/itsPLK/ps5-payload-manager/pull/162) fix(storage-hub): pin payloads with available updates to the top · Nov 2026
 - **[leolobato/playden-ps5](https://github.com/leolobato/playden-ps5)** (1 merged)
