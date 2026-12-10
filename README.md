@@ -43,6 +43,8 @@ Want a feature added to a payload? Open an issue on its repo and mention me. I h
 Merged PRs in other people's repos, updated daily.
 
 <!-- MERGED_PRS:START -->
+- **[pedrohti/PS5LinkCentalizer](https://github.com/pedrohti/PS5LinkCentalizer)** (1 merged)
+  - [#8](https://github.com/pedrohti/PS5LinkCentalizer/pull/8) Add Dang3rZone/Haul · Dec 2026
 - **[quer3q/kraken-mount](https://github.com/quer3q/kraken-mount)** (12 merged)
   - [#147](https://github.com/quer3q/kraken-mount/pull/147) Failed builds show the title prefix once, and a moved game stays listed · Dec 2026
   - [#144](https://github.com/quer3q/kraken-mount/pull/144) Files tab with an include list · Dec 2026
